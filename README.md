@@ -42,3 +42,8 @@ This project presents an interactive Power BI dashboard to analyze restaurant pe
  Conclusion
 
 This dashboard demonstrates how business data can be transformed into meaningful insights using Power BI.
+## Business Insights
+- Peak revenue was generated during weekends
+- Certain menu categories contributed higher profit margins
+- Customer ordering trends helped identify best-selling items
+- Dashboard insights supported operational decision-making
